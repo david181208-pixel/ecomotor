@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ecomotor · Piezas sostenibles para coches y motos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a href="#inicio" class="logo">Ecomotor</a>
+  <nav>
+    <a href="#historia">Historia</a>
+    <a href="#problema">Problema</a>
+    <a href="#solucion">Solución</a>
+    <a href="#tienda">Tienda</a>
+    <a href="#galeria">Galería</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <span class="leaf" style="--x:8vw;--d:7s;--s:2rem">🍃</span><span class="leaf" style="--x:25vw;--d:9s;--s:3rem">🍃</span><span class="leaf" style="--x:45vw;--d:6s;--s:1.6rem">🍃</span><span class="leaf" style="--x:63vw;--d:10s;--s:2.6rem">🍃</span><span class="leaf" style="--x:80vw;--d:8s;--s:2rem">🍃</span><span class="leaf" style="--x:92vw;--d:11s;--s:3.2rem">🍃</span>
+  <h1>El motor<br>también puede<br>respirar</h1>
+  <p>Piezas más sostenibles para coches y motos. Baja para ver cómo cambia el humo.</p>
+  <a class="btn" href="#tienda">Ver piezas</a>
+  <div class="scroll-hint">Desliza hacia abajo</div>
+</section>
+
+<!-- ESCENA 3D (three.js): Porsche 911 GT3 RS -->
+<section class="scene" id="escena">
+  <div class="stage">
+    <p class="scene-text" id="sceneText">Así circulamos hoy…</p>
+    <canvas id="gl" aria-label="Porsche 911 GT3 RS y Tesla en 3D"></canvas>
+    <div class="zero" id="zero"><i></i>Tesla · 0 emisiones de escape</div>
+  </div>
+</section>
+
+<section id="historia" class="sec">
+  <h2>Cómo hemos llegado hasta aquí</h2>
+  <p class="lead">Del primer motor de gasolina a la electrificación: más de 130 años de movimiento.</p>
+  <div class="timeline">
+    <article class="tl"><div class="photo" style="--img:url(img/benz.jpg);--g:#e9b44c,#d1495b"></div>
+      <h3>1886 · Benz Patent-Motorwagen</h3><p>Karl Benz patenta el primer automóvil con motor de combustión interna. Nace una nueva forma de moverse.</p></article>
+    <article class="tl"><div class="photo" style="--img:url(img/ford-t.jpg);--g:#00798c,#edae49"></div>
+      <h3>1908 · Ford T</h3><p>La producción en cadena abarata el coche y lo convierte en un objeto de masas. También se disparan las emisiones.</p></article>
+    <article class="tl"><div class="photo" style="--img:url(img/crisis.jpg);--g:#30638e,#d1495b"></div>
+      <h3>Años 70 · Crisis del petróleo</h3><p>El precio del crudo se descontrola y la eficiencia pasa a ser una prioridad para fabricantes y conductores.</p></article>
+    <article class="tl"><div class="photo" style="--img:url(img/prius.jpg);--g:#66a182,#edae49"></div>
+      <h3>1997 · Toyota Prius</h3><p>Sale a la venta el primer híbrido fabricado en serie. La movilidad sostenible llega a la calle.</p></article>
+    <article class="tl"><div class="photo" style="--img:url(img/electrico.jpg);--g:#00a6a6,#6c5ce7"></div>
+      <h3>Hoy · Eléctricos y reciclaje</h3><p>Coches y motos eléctricos, baterías de segunda vida y piezas fabricadas con materiales reciclados.</p></article>
+  </div>
+</section>
+
+<section id="problema" class="sec smog">
+  <h2>El problema de hoy</h2>
+  <p class="lead">Pasa el ratón (o toca) sobre cada tarjeta para darle la vuelta.</p>
+  <div class="flips">
+    <div class="flip"><div class="in"><div class="front"><b>≈ 1/4</b><span>de las emisiones de CO₂ del sistema energético mundial vienen del transporte</span></div><div class="back">Y la mayor parte procede del transporte por carretera: coches, motos y camiones.</div></div></div>
+    <div class="flip"><div class="in"><div class="front"><b>Residuos</b><span>Aceites, neumáticos y baterías usados</span></div><div class="back">Mal gestionados contaminan suelo y agua. Bien reciclados, se convierten en materia prima.</div></div></div>
+    <div class="flip"><div class="in"><div class="front"><b>Partículas</b><span>Frenos y neumáticos también contaminan</span></div><div class="back">Al desgastarse sueltan polvo fino, incluso en vehículos eléctricos. Importa de qué están hechas las piezas.</div></div></div>
+  </div>
+</section>
+
+<section id="solucion" class="sec clean">
+  <h2>La solución está en las piezas</h2>
+  <p class="lead">No hace falta cambiar de vehículo para empezar: cada pieza cuenta.</p>
+  <div class="sol">
+    <div><h3>Reciclar</h3><p>Materiales recuperados que dan una segunda vida a lo que ya existe.</p></div>
+    <div><h3>Reducir</h3><p>Aceites y componentes más duraderos, con menos cambios y menos residuos.</p></div>
+    <div><h3>Electrificar</h3><p>Kits y baterías para pasar a la movilidad eléctrica en moto y coche.</p></div>
+  </div>
+</section>
+
+<section id="tienda" class="sec">
+  <h2>Tienda de piezas sostenibles</h2>
+  <p class="lead">Catálogo de ejemplo: cambia nombres y precios por los tuyos.</p>
+  <div class="shop">
+    <article class="prod" style="--c:#00a6a6"><div class="ico">⚡</div><h3>Kit conversión eléctrica (moto)</h3><p>Motor y controlador para pasar una moto pequeña a eléctrica.</p><b>1.290 €</b><button>Añadir</button></article>
+    <article class="prod" style="--c:#66a182"><div class="ico">♻</div><h3>Neumáticos con caucho reciclado</h3><p>Fabricados con parte de material recuperado. Coche y moto.</p><b>89 €</b><button>Añadir</button></article>
+    <article class="prod" style="--c:#edae49"><div class="ico">💧</div><h3>Aceite biodegradable</h3><p>Lubricante de base vegetal para motores compatibles.</p><b>34 €</b><button>Añadir</button></article>
+    <article class="prod" style="--c:#d1495b"><div class="ico">🛑</div><h3>Pastillas de freno sin cobre</h3><p>Menos polvo contaminante al frenar.</p><b>47 €</b><button>Añadir</button></article>
+    <article class="prod" style="--c:#6c5ce7"><div class="ico">🔋</div><h3>Batería de segunda vida</h3><p>Celdas reacondicionadas para motos y scooters eléctricos.</p><b>420 €</b><button>Añadir</button></article>
+    <article class="prod" style="--c:#30638e"><div class="ico">🌀</div><h3>Filtro de aire reutilizable</h3><p>Se lava y se vuelve a usar durante años.</p><b>52 €</b><button>Añadir</button></article>
+  </div>
+</section>
+
+<section id="galeria" class="sec">
+  <h2>Galería</h2>
+  <p class="lead"></p>
+  <div class="ring"><div class="ring-in">
+    <div class="photo" style="--i:0;--img:url(img/g1.jpg);--g:#00a6a6,#edae49"></div>
+    <div class="photo" style="--i:1;--img:url(img/g2.jpg);--g:#d1495b,#6c5ce7"></div>
+    <div class="photo" style="--i:2;--img:url(img/g3.jpg);--g:#66a182,#30638e"></div>
+    <div class="photo" style="--i:3;--img:url(img/g4.jpg);--g:#edae49,#d1495b"></div>
+    <div class="photo" style="--i:4;--img:url(img/g5.jpg);--g:#6c5ce7,#00a6a6"></div>
+    <div class="photo" style="--i:5;--img:url(img/g6.jpg);--g:#30638e,#66a182"></div>
+  </div></div>
+</section>
+
+<footer class="foot">
+  <h2>Muévete sin dejar huella</h2>
+  <a class="btn" href="mailto:hola@ecomotor.example">Escríbenos</a>
+  <p>© 2026 Ecomotor · Proyecto sobre sostenibilidad en el motor</p>
+</footer>
+
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script src="script.js"></script>
+<script type="module" src="car3d.js"></script>
+</body>
+</html>
